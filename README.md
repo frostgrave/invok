@@ -1,6 +1,14 @@
+## Формулы Excel
+
+```excel
 ="INSERT INTO Product_name (product_name) VALUES (N'"&B3&"');"
 ="INSERT INTO НазваниеТаблицы (столбец1, столбец2, столбец3) VALUES (N'" & A2 & "', " & B2 & ", '" & ТЕКСТ(C2; "ДД.ММ.ГГГГ") & "');"
 =ИНДЕКС($A$2:$A$10; ПОИСКПОЗ(E2; $B$2:$B$10; 0))
+```
+
+## Фрагмент C# — авторизация
+
+```csharp
         private void BTNLogin_Click(object sender, RoutedEventArgs e)
         {
             string ClkLog = TXTLogin.Text.Trim();
@@ -32,8 +40,13 @@
                     MessageBox.Show("Ошибка при подключении к БД");
                 }
 private void Button_Click(object sender, RoutedEventArgs e) { SecondWindow secondWindow = new SecondWindow(); secondWindow.Show(); this.Close(); }
-1. MainWindow.xaml
+```
+
+## 1. MainWindow.xaml
+
 Полный XAML главного окна: авторизация, каталог, корзина и вкладка заказов. Вставить целиком в MainWindow.xaml.
+
+```xml
 <Window x:Class="ChudoObuv.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
@@ -302,9 +315,13 @@ private void Button_Click(object sender, RoutedEventArgs e) { SecondWindow secon
         </TabControl>
     </Grid>
 </Window>
- 
-2. MainWindow.xaml.cs
+```
+
+## 2. MainWindow.xaml.cs
+
 Полный C# code-behind: работа с SQL Server, логин и роли, каталог, корзина, оформление и управление заказами. Вставить целиком в MainWindow.xaml.cs.
+
+```csharp
 using System;
 using System.Collections.ObjectModel;
 using System.Data;
@@ -1547,3 +1564,4 @@ VALUES (@productId, @sizeId, @quantity);";
         public int Quantity { get; set; }
     }
 }
+```

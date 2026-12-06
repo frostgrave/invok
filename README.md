@@ -1,7 +1,6 @@
 ="INSERT INTO Product_name (product_name) VALUES (N'"&B3&"');"
 ="INSERT INTO НазваниеТаблицы (столбец1, столбец2, столбец3) VALUES (N'" & A2 & "', " & B2 & ", '" & ТЕКСТ(C2; "ДД.ММ.ГГГГ") & "');"
 =ИНДЕКС($A$2:$A$10; ПОИСКПОЗ(E2; $B$2:$B$10; 0))
-
         private void BTNLogin_Click(object sender, RoutedEventArgs e)
         {
             string ClkLog = TXTLogin.Text.Trim();
